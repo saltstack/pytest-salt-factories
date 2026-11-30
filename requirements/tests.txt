@@ -3,3 +3,4 @@ docker>=4.0.0
 pytest-subtests
 pyfakefs
 importlib-metadata
+tornado>=6.3.3,<7
