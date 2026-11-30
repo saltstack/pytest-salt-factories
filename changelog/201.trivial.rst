@@ -1,0 +1,1 @@
+Pinned ``sphinxcontrib-towncrier < 0.5`` and added ``tornado>=6.3.3,<7`` to the test requirements so the Docs job and the Salt 3007 test matrix rows can install cleanly.
